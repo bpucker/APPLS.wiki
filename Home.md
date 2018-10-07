@@ -9,3 +9,12 @@ Pucker, B., Holtgräwe, D., Rosleff Sörensen, T., Stracke, R., Viehöver, P., a
 Pucker, B., Holtgräwe, D., & Weisshaar, B. (2017). Consideration of non-canonical splice sites improves gene prediction on the Arabidopsis thaliana Niederzenz-1 genome sequence. BMC Research Notes, 10, 667. [doi:10.1186/s13104-017-2985-y](https://doi.org/10.1186/s13104-017-2985-y)
 
 Haak, M., Vinke, S., Keller, W., Droste, J., Rückert, C., Kalinowski, J., & Pucker, B. (2018). High Quality de Novo Transcriptome Assembly of Croton tiglium. Frontiers in Molecular Biosciences, 5. [doi:10.3389/fmolb.2018.00062](https://doi.org/10.3389/fmolb.2018.00062)
+
+
+
+
+
+Additional courses are listed here:
+
+https://www.cebitec.uni-bielefeld.de/~bpucker
+
